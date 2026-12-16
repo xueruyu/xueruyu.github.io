@@ -11,4 +11,4 @@ I am a third-year Ph.D. student in Human-Centered Computing at [Georgia Institut
 
 Prior to GT, I received a B.S. in education and math from [Vanderbilt University](https://www.vanderbilt.edu) and M.Ed. in learning design from [Harvard University](https://www.gse.harvard.edu). I also worked as a high school CS and math teacher.
 
-In my spare time, I watch sci-fi movies🎬, build lego🏛️, walk in the forests🌲.
+In my spare time, I watch sci-fi movies🎬, build lego🏛️, explore trails🌲.
